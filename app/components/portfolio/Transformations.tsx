@@ -539,6 +539,18 @@ const CASES: CaseStudy[] = [
           },
         ],
       },
+      {
+        year: "2026",
+        name: "Room Controls in Companion Mode",
+        desc: "Control the conference room from your own laptop. Checked-in participants can mute the room, switch the camera, adjust framing and raise the room's hand without reaching for the touch controller.",
+        image: "/assets/companionroomcontrols.gif",
+        links: [
+          {
+            label: "Workspace Updates",
+            url: "https://workspaceupdates.googleblog.com/2026/12/pre-launch-admin-controls-to-manage-room-controls-on-Google-Meet-hardware-devices-from-Companion-mode.html",
+          },
+        ],
+      },
     ],
   },
 ];
